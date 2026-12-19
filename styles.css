@@ -1,0 +1,62 @@
+/* A small reset so the page starts consistently. Leave these three rules. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: #172554; background: #ffffff; }
+img { max-width: 100%; height: auto; }
+
+/* Your palette. Change the values, then use the variables below. */
+:root {
+  --accent: #15803d;
+  --accent-soft: #e8f5ec;
+}
+
+/* Your styles start here. */
+body { color: #1b1f23; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 3px solid var(--accent);
+}
+.site-name { margin: 0; font-weight: 700; color: var(--accent); }
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
+a { color: var(--accent); }
+
+main { max-width: 42rem; margin: 0 auto; padding: 1rem; }
+h1 { color: var(--accent); line-height: 1.2; }
+h2 { margin: 0 0 0.75rem; color: var(--accent); }
+
+section {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 2px solid var(--accent);
+  background: var(--accent-soft);
+}
+
+label { display: block; margin-top: 0.75rem; font-weight: 600; }
+input, select { font: inherit; padding: 0.5rem; width: 100%; max-width: 20rem; display: block; }
+button {
+  font: inherit;
+  padding: 0.6rem 1.1rem;
+  margin-top: 1rem;
+  color: #ffffff;
+  background: var(--accent);
+  border: 0;
+  border-radius: 6px;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+footer { padding: 1rem; border-top: 3px solid var(--accent); text-align: center; }
+
+/* Phone width */
+input, select, button { max-width: 100%; }
+header, main, footer { padding-left: 1rem; padding-right: 1rem; }
+@media (max-width: 40rem) {
+  header { flex-direction: column; align-items: flex-start; }
+}
